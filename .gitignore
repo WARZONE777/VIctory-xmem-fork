@@ -84,3 +84,8 @@ Thumbs.db
 /fix/
 *.log
 vkd3d-proton.cache*
+
+# Hefesto: lo que no debe subir a GitHub
+*.tmp
+.agent/
+.papelera/
